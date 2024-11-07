@@ -1,4 +1,4 @@
-#Project: JumpStart
+# Project: JumpStart
 Welcome to the JumpStart wiki!
 
 ## Home
