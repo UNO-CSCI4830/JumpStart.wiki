@@ -2,38 +2,6 @@ If you wish to load MongoDB on your local machine to play around with it, please
 
 # Installing and starting MongoDB
 
-## RHEL
-Prep repo
-```
-$ touch /etc/yum.repos.d/mongodb-org-8.0.repo
-$ echo "name=MongoDB Repository" >> /etc/yum.repos.d/mongodb-org-8.0.repo
-$ echo "baseurl=https://repo.mongodb.org/yum/redhat/9/mongodb-org/8.0/x86_64/" >> /etc/yum.repos.d/mongodb-org-8.0.repo
-$ echo "gpgcheck=1" >> /etc/yum.repos.d/mongodb-org-8.0.repo
-$ echo "enabled=1" >> /etc/yum.repos.d/mongodb-org-8.0.repo
-$ echo "gpgkey=https://pgp.mongodb.com/server-8.0.asc" >> /etc/yum.repos.d/mongodb-org-8.0.repo
-```
-
-Install mongodb-org
-```
-$ sudo yum install mongodb-mongosh-shared-openssl3
-$ sudo yum install mongodb-org
-```
-
-Start mongodb-service
-```
-$ sudo systemctl start mongod
-$ sudo systemctl status mongod
-```
-
-Launch mongod
-`$ mongosh`
-
-Installing Node.js MongoDB Drivers
-`$ npm install mongodb`
-
-Run below to fill Posts DB
-`$ node ./src/backend/loadDB.js`
-
 ## Windows
 Download installer 
 https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.3-signed.msi
@@ -75,4 +43,36 @@ Please let @djseth-81 know if these instructions don't work, or you can referenc
 
 # Building Example Posts DB
 Assuming you're in the JumpStart directory, run:
+`$ node ./src/backend/loadDB.js`
+
+## RHEL
+Prep repo
+```
+$ touch /etc/yum.repos.d/mongodb-org-8.0.repo
+$ echo "name=MongoDB Repository" >> /etc/yum.repos.d/mongodb-org-8.0.repo
+$ echo "baseurl=https://repo.mongodb.org/yum/redhat/9/mongodb-org/8.0/x86_64/" >> /etc/yum.repos.d/mongodb-org-8.0.repo
+$ echo "gpgcheck=1" >> /etc/yum.repos.d/mongodb-org-8.0.repo
+$ echo "enabled=1" >> /etc/yum.repos.d/mongodb-org-8.0.repo
+$ echo "gpgkey=https://pgp.mongodb.com/server-8.0.asc" >> /etc/yum.repos.d/mongodb-org-8.0.repo
+```
+
+Install mongodb-org
+```
+$ sudo yum install mongodb-mongosh-shared-openssl3
+$ sudo yum install mongodb-org
+```
+
+Start mongodb-service
+```
+$ sudo systemctl start mongod
+$ sudo systemctl status mongod
+```
+
+Launch mongod
+`$ mongosh`
+
+Installing Node.js MongoDB Drivers
+`$ npm install mongodb`
+
+Run below to fill Posts DB
 `$ node ./src/backend/loadDB.js`
