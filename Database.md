@@ -1,10 +1,8 @@
-# Loading MongoDB on your personal machine
-
 If you wish to load MongoDB on your local machine to play around with it, please follow these instructions on how to install MongoDB, the Node.JS drivers, and to add some example documents.
 
 # Installing and starting MongoDB
 
-## ============ RHEL ============
+## RHEL
 Prep repo
 ```
 $ touch /etc/yum.repos.d/mongodb-org-8.0.repo
@@ -36,7 +34,7 @@ Installing Node.js MongoDB Drivers
 Run below to fill Posts DB
 `$ node ./src/backend/loadDB.js`
 
-## ============ Windows ============
+## Windows
 Download installer 
 https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.3-signed.msi
 
@@ -62,7 +60,7 @@ install npm mongodb tools
 Run below to fill Posts DB
 `$ node ./src/backend/loadDB.js`
 
-## ============ Mac ============
+## Mac
 install packages
 ```
 $ brew tap mongodb/brew
