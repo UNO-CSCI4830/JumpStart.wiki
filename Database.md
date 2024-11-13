@@ -1,12 +1,11 @@
 If you wish to load MongoDB on your local machine to play around with it, please follow these instructions on how to install MongoDB, the Node.JS drivers, and to add some example documents.
 
-If you have trouble with these instructions, please let me (@djseth-81) know if these instructions don't work, or you can reference the official documentation [![here]](https://www.mongodb.com/docs/manual/installation/)
+If you have trouble with these instructions, please let me (@djseth-81) know if these instructions don't work, or you can reference the official documentation [here](https://www.mongodb.com/docs/manual/installation/)
 
 # Installing and starting MongoDB
 
 ## Windows
-Download installer 
-https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.3-signed.msi
+[Download installer](https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.3-signed.msi)
 
 Follow install prompt
 
