@@ -10,7 +10,7 @@ If you have trouble with these instructions, please let me (@djseth-81) know if 
 3. Create new DB folder in desired location
 4. Open Command Prompt as admin and paste:
   `"C:\Program Files\MongoDB\Server\8.0\bin\mongod.exe" --dbpath="c:[PATH-TO-DB]`
-   a. optionally, add to mongod.exe binary to $PATH
+\ta. optionally, add to mongod.exe binary to $PATH
 5. Open MongoDBCompass app
 6. Click the Add New Connection button, or the plus in the Connections column
 7. Enter localhost:27017 into URI
