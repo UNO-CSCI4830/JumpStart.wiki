@@ -47,8 +47,6 @@ $ sudo yum install mongodb-org
 $ sudo systemctl start mongod
 $ sudo systemctl status mongod
 ```
-Optionally, enable the daemon
-   ```$ sudo systemctl enable mongod```
 4. Launch mongod
 `$ mongosh`
 5. Installing Node.js MongoDB Drivers
