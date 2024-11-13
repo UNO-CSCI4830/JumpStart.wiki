@@ -8,9 +8,8 @@ If you have trouble with these instructions, please let me (@djseth-81) know if 
 1. [Download installer](https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.3-signed.msi)
 2. Follow install prompt
 3. Create new DB folder in desired location
-4. Open Command Prompt as admin and paste:
+4. Open Command Prompt as admin and paste into the window:
   ```"C:\Program Files\MongoDB\Server\8.0\bin\mongod.exe" --dbpath="c:[PATH-TO-DB]```
-a. optionally, add to mongod.exe binary to $PATH
 5. Open MongoDBCompass app
 6. Click the Add New Connection button, or the plus in the Connections column
 7. Enter localhost:27017 into URI
@@ -48,8 +47,8 @@ $ sudo yum install mongodb-org
 $ sudo systemctl start mongod
 $ sudo systemctl status mongod
 ```
-    a. Optionally, enable the daemon
-    `$ sudo systemctl enable mongod`
+Optionally, enable the daemon
+   ```$ sudo systemctl enable mongod```
 4. Launch mongod
 `$ mongosh`
 5. Installing Node.js MongoDB Drivers
