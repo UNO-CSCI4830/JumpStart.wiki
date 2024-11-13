@@ -1,5 +1,7 @@
 If you wish to load MongoDB on your local machine to play around with it, please follow these instructions on how to install MongoDB, the Node.JS drivers, and to add some example documents.
 
+If you have trouble with these instructions, please let me (@djseth-81) know if these instructions don't work, or you can reference the official documentation [![here]](https://www.mongodb.com/docs/manual/installation/)
+
 # Installing and starting MongoDB
 
 ## Windows
@@ -39,7 +41,7 @@ $ brew install mongodb-community@8.0
 launch mongodb
 `$ brew services start mongodb-community@8.0`
 
-Please let @djseth-81 know if these instructions don't work, or you can reference the official documentation [![here](https://www.mongodb.com/docs/manual/installation/)]
+
 
 # Building Example Posts DB
 Assuming you're in the JumpStart directory, run:
