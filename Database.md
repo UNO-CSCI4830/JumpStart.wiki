@@ -14,8 +14,8 @@ If you have trouble with these instructions, please let me (@djseth-81) know if 
 6. Click the Add New Connection button, or the plus in the Connections column
 7. Enter localhost:27017 into URI
 8. Select Save & Connect
-9. install npm mongodb tools
-   `npm install mongodb`
+9. install npm mongodb tools by copying the below line into Command prompt or Powershell
+   ```npm install mongodb```
 
 ## Mac
 1. install packages
@@ -37,7 +37,7 @@ $ echo "gpgcheck=1" >> /etc/yum.repos.d/mongodb-org-8.0.repo
 $ echo "enabled=1" >> /etc/yum.repos.d/mongodb-org-8.0.repo
 $ echo "gpgkey=https://pgp.mongodb.com/server-8.0.asc" >> /etc/yum.repos.d/mongodb-org-8.0.repo
 ```
-2. Install mongodb-org
+2. Install mongodb-org packages
 ```
 $ sudo yum install mongodb-mongosh-shared-openssl3
 $ sudo yum install mongodb-org
@@ -47,11 +47,11 @@ $ sudo yum install mongodb-org
 $ sudo systemctl start mongod
 $ sudo systemctl status mongod
 ```
-4. Launch mongod
-`$ mongosh`
-5. Installing Node.js MongoDB Drivers
-`$ npm install mongodb`
+4. Launch mongod shell
+```$ mongosh```
+5. Install Node.js MongoDB Drivers
+```$ npm install mongodb```
 
 # Building Example Posts DB
 Assuming you're in the JumpStart directory, run:
-`$ node ./src/backend/loadDB.js`
+```$ node ./src/backend/loadDB.js```
