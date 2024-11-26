@@ -55,3 +55,19 @@ $ sudo systemctl status mongod
 # Building Example Posts DB
 Assuming you're in the JumpStart directory, run:
 ```$ node ./src/backend/loadDB.js```
+
+# Interfacing DB with React
+It's likely your cache might cause problems when loading this database. Here's how we can fix this:
+0. Stop all node and npm stuff by running the following commands
+```
+killall node
+killall node
+```
+1. In your package.json file, add the following field:
+```"proxy": "http://localhost:3001"```
+2. Delete package-lock.json
+3. delete the node_modules folder
+4. Re-install node_modules by running
+```npm install```
+
+After you perform the above steps, you will need to run (assuming you're in the JumpStart directory) ```node src/backend/server.js``` in order for React to pull from the DB.
