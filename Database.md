@@ -61,7 +61,7 @@ It's likely your cache might cause problems when loading this database. Here's h
 0. Stop all node and npm stuff by running the following commands
 ```
 killall node
-killall node
+killall npm
 ```
 1. In your package.json file, add the following field:
 ```"proxy": "http://localhost:3001"```
