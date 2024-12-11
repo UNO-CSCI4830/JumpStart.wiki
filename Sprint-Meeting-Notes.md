@@ -2,7 +2,10 @@ This will be updated with the taken notes from our sprint meetings.
 
 These have not been organized, but will be consolidated for the final project documentation.
 
-Meeting Notes for 9/13
+
+
+
+# Meeting Notes for 9/13
 
 Tasks:
 Compile a list of UNO resources
@@ -109,7 +112,7 @@ Preliminary tech stack in discord
 Seth has some options for self-hosting the website if that works
 
 
-10-30-2024 - Meeting prior to Sprint 1 Presentation / Demo
+# 10-30-2024 - Meeting prior to Sprint 1 Presentation / Demo
 
 Home page - Seth
 
@@ -135,7 +138,7 @@ Submit resource/Sign in - Elijah
 
 
 
-10-31-24
+# 10-31-24
 Peer review
 Elijah Gnuse:
 -Resource page
@@ -177,7 +180,7 @@ Jocelyn Horn:
 
 
 
-Weekly Meeting 11/6
+# Weekly Meeting 11/6
 
 Agenda: 
 Figure out how we're going to do the github wiki
@@ -216,9 +219,9 @@ Put turning into publicly available website on hold
 Need handlers for different UI elements
 
 
-Weekly Meeting, 11-13-24: 
+# Weekly Meeting, 11-13-24: 
 
 Meeting Agenda:
 How'd the week go for everybody
 Planning out next steps
-Plan for meeting with professor next week
+
