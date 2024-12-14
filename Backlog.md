@@ -1,25 +1,10 @@
 # Current Project Tasks
 
-Seth: Implementing Database
+No current tasks.
 
-Fritz: Implementing Admin dashboard for admin capabilities
+# Project Backlog
 
-Oliver: Implementing tests
-
-Elijah: Improving Wiki and figuring out frontend
-
-Yolvin: Work with Seth on website backend
-
-Jocelyn: Sorting out Github
-
-
-
-
-# Project Backlog (incomplete list)
-- Implement functionality for user accounts
-- Further improve website UI
-
-
+No current backlog.
 
 # Completed Tasks (incomplete list)
 
@@ -29,3 +14,11 @@ Jocelyn: Sorting out Github
 - Implement Home, Resources, Advice, Events, and Connect pages
 
 - Create project wiki and improve GitHub repository
+
+- Implement Database
+- Implement Admin dashboard for admin capabilities
+- Implement tests
+- Improve repository Wiki
+
+- Implement functionality for user accounts
+- Further improve website UI
